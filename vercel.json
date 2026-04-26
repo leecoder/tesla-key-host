@@ -1,0 +1,1 @@
+{"name":"tesla-key-host","version":2,"public":true,"builds":[{"src":"public/**","use":"@vercel/static"}],"routes":[{"src":"/.well-known/appspecific/com.tesla.3p.public-key.pem","dest":"/public/.well-known/appspecific/com.tesla.3p.public-key.pem","headers":{"Content-Type":"text/plain"}}]}
